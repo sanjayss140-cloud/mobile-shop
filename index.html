@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGA Nathan | Premium Mobile Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<div class="logo">
+
+LOGA <span>Nathan</span>
+
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#phones">Phones</a>
+
+<a href="#offers">Offers</a>
+
+<a href="#accessories">Accessories</a>
+
+<a href="#about">About</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+<div class="icons">
+
+<button id="searchBtn">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</button>
+
+<button id="loginBtn">
+
+<i class="fa-solid fa-user"></i>
+
+</button>
+
+<button id="cartBtn">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+</button>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+
+Experience the Future of Smartphones
+
+</h1>
+
+<p>
+
+Premium Apple-inspired mobile shopping experience.
+
+</p>
+
+<button id="shopNow">
+
+Explore Phones
+
+</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900" alt="Phone">
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features">
+
+<div class="feature">
+
+<i class="fa-solid fa-truck-fast"></i>
+
+<h3>Fast Delivery</h3>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-shield"></i>
+
+<h3>Warranty</h3>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-mobile-screen"></i>
+
+<h3>Latest Phones</h3>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-medal"></i>
+
+<h3>Original Products</h3>
+
+</div>
+
+</section>
+
+<!-- PHONES -->
+
+<section id="phones">
+
+<h2>Featured Smartphones</h2>
+
+<div class="phone-grid" id="phoneGrid">
+
+</div>
+
+</section>
+
+<!-- OFFERS -->
+
+<section id="offers">
+
+<h2>Today's Offers</h2>
+
+<div class="offer-box">
+
+<h3>Flat ₹5000 OFF</h3>
+
+<p>
+
+On selected flagship smartphones.
+
+</p>
+
+<button>View Offer</button>
+
+</div>
+
+</section>
+
+<!-- ACCESSORIES -->
+
+<section id="accessories">
+
+<h2>Accessories</h2>
+
+<div class="accessories">
+
+<div class="acc-card">
+
+🎧
+
+<h3>AirPods</h3>
+
+</div>
+
+<div class="acc-card">
+
+⌚
+
+<h3>Smart Watch</h3>
+
+</div>
+
+<div class="acc-card">
+
+🔋
+
+<h3>Power Bank</h3>
+
+</div>
+
+<div class="acc-card">
+
+📱
+
+<h3>Cases</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About LOGA Nathan</h2>
+
+<p>
+
+LOGA Nathan brings premium smartphones with beautiful shopping experience inspired by modern Apple aesthetics.
+
+We provide only original products with warranty and excellent customer support.
+
+</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email : loganathan@gmail.com</p>
+
+<p>Phone : +91 9876543210</p>
+
+<p>Location : Chennai</p>
+
+<button>Call Now</button>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>LOGA Nathan</h2>
+
+<p>Premium Mobile Store</p>
+
+<p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+<!-- SEARCH MODAL -->
+
+<div class="modal" id="searchModal">
+
+<div class="modal-content">
+
+<span class="close" id="closeSearch">&times;</span>
+
+<h2>Search Phones</h2>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search smartphones...">
+
+<div id="searchResults"></div>
+
+</div>
+
+</div>
+
+<!-- LOGIN MODAL -->
+
+<div class="modal" id="loginModal">
+
+<div class="modal-content">
+
+<span class="close" id="closeLogin">&times;</span>
+
+<h2>Staff Login</h2>
+
+<input type="text" placeholder="Username">
+
+<input type="password" placeholder="Password">
+
+<button>Login</button>
+
+</div>
+
+</div>
+
+<!-- PRODUCT DETAILS -->
+
+<div class="modal" id="productModal">
+
+<div class="modal-content product-content">
+
+<span class="close" id="closeProduct">&times;</span>
+
+<div id="productDetails"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
